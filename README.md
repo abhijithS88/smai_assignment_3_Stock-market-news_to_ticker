@@ -6,6 +6,11 @@ A Streamlit web app that fetches Indian financial news via RSS, classifies artic
 
 ---
 
+
+https://github.com/user-attachments/assets/9fd9377b-cdeb-4b18-8d77-aea7e5d66277
+
+
+
 ## 🎯 Features
 
 - **Live RSS Feeds**: Fetches latest news from MoneyControl & Economic Times
