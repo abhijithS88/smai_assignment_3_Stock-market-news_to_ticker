@@ -393,21 +393,7 @@ This project is part of SMAI Course Assignment 3. Use for educational purposes.
 
 ---
 
-## 📧 Contact & Support
 
-**Issue**: File a GitHub issue with details  
-**Question**: Check [technical_summary.md](report/technical_summary.md) or README sections above
-
----
-
-**Last Updated**: May 6, 2026  
-**Status**: ✅ Production Ready (Tier 1)
-The notebook includes classification report, confusion matrix, confidence analysis, and ticker extraction demo.
-
-### Option 2: Run the evaluation script
-```bash
-python evaluation/evaluation_script.py
-```
 
 Both methods test zero-shot classification on ~38 curated Indian financial headlines and report:
 - Overall accuracy & per-category accuracy
@@ -417,32 +403,6 @@ Both methods test zero-shot classification on ~38 curated Indian financial headl
 
 ---
 
-## ☁️ Deploy on Streamlit Cloud
-
-1. Push code to a **public GitHub repository**
-2. Go to [share.streamlit.io](https://share.streamlit.io)
-3. Click **"New app"** → Select your repo → Set `app.py` as the main file
-4. (Optional) Add `GEMINI_API_KEY` in **Secrets** section:
-   ```toml
-   GEMINI_API_KEY = "your-api-key-here"
-   ```
-5. Click **Deploy**!
-
----
-
-## 🧪 Running on Google Colab
-
-```python
-# In a Colab cell:
-!pip install streamlit feedparser transformers torch google-generativeai
-
-# Upload project files or clone from GitHub
-# Then run:
-!streamlit run app.py &>/dev/null &
-!npx localtunnel --port 8501
-```
-
----
 
 ## ⚠️ Limitations
 
@@ -453,15 +413,15 @@ Both methods test zero-shot classification on ~38 curated Indian financial headl
 
 ---
 
-## 📄 License
-
-This project is for academic purposes (SMAI Assignment 3, IIIT Hyderabad).
-
----
-
 ## 🙏 Acknowledgements
 
 - **Models**: Meta AI (BART-MNLI, BART-CNN), Google (Gemini 1.5 Flash)
 - **Data Sources**: MoneyControl, Economic Times (public RSS feeds)
 - **Ticker Data**: NSE India (securities list)
 - **Tools**: Claude AI was used for code scaffolding and report drafting
+
+---
+
+## Team 
+- **Member 1**: Sangarsu Abhijith (2025202032)
+- **Member 2**: Harsh Jaiswal (2025204011)
